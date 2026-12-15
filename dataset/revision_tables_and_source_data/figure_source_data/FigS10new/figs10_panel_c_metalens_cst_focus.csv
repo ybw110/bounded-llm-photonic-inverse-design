@@ -1,0 +1,4 @@
+selector,wavelength_um,grid_dx_um,designed_f_um,win_peak_x_um,win_peak_z_um,axial_shift_dz_um,lateral_shift_dx_um,radial_focus_err_um,fwhm_at_zpeak_um,fwhm_at_zpeak_lambda,fwhm_at_z80_near_um,power_frac_3fwhm_at_zpeak,power_frac_absx_le10_z80,power_frac_absx_le10_zpeak,intensity_enh_onaxis_z80,intensity_enh_peak_zpeak,raw_peak_E_win,raw_center_E_z80
+Manual,6.2457,1.95,80.0,0.0,80.0,0.0,0.0,0.0,10.341,1.656,10.341,0.3243,0.2322,0.2322,1.8247,1.8247,0.9508,0.9508
+DeepSeek,6.2457,1.95,80.0,-5.85,83.9,3.9,-5.85,7.031,10.24,1.639,21.304,0.4438,0.2741,0.3638,1.0372,2.301,1.1505,0.7783
+GLM-5.1,6.2457,1.95,80.0,0.0,95.6,15.6,0.0,15.6,7.975,1.277,58.569,0.2189,0.2078,0.1844,1.2919,1.8516,1.0033,0.8357

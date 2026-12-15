@@ -1,0 +1,16 @@
+{
+  "case_id": "b2_15_target_h_replay_fail_q0128",
+  "target_domain": "target_h",
+  "selected_bank_domain": "target_h",
+  "structure_type": "h_shape",
+  "frequency_min_thz": 30.0,
+  "frequency_max_thz": 60.0,
+  "param_map": {
+    "thickness": 0.5199999809265137,
+    "refractive_index": 4.989999771118164,
+    "Lx": 0.6299999952316284,
+    "Lx1": 0.8500000238418579,
+    "Ly": 0.7799999713897705,
+    "Ly1": 1.9299999475479126
+  }
+}

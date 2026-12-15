@@ -1,0 +1,7 @@
+sampling_mode,seed,policy,selected_budget,cum_acquired,Pool_Target_S50,Direct_Rank1_TS,DomainFiltered_Rank1_TS,PNN_Reranked_Top1_TS,Memory_MSE_Top1_TS,Memory_FullCriteria_Top1_TS
+independent,48,Fixed_H200,200.0,200.0,0.61,0.364,0.44,0.506,0.53,0.61
+independent,48,Preview_Greedy,68.7,368.0,0.792,0.272,0.564,0.65,0.692,0.792
+independent,48,DeepSeek_exposed,74.56,368.0,0.792,0.326,0.56,0.646,0.688,0.792
+independent,48,GLM51_exposed,73.64,368.0,0.792,0.29,0.552,0.648,0.692,0.792
+independent,48,Gemini_exposed,71.44,368.0,0.788,0.338,0.566,0.648,0.678,0.788
+independent,48,DeepSeek_withheld,200.0,200.0,0.61,0.364,0.44,0.506,0.53,0.61

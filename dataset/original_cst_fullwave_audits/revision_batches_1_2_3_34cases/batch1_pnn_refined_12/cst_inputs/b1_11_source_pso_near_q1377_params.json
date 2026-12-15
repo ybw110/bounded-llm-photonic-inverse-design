@@ -1,0 +1,14 @@
+{
+  "case_id": "b1_11_source_pso_near_q1377",
+  "target_domain": "source",
+  "selected_bank_domain": "source",
+  "structure_type": "cylinder",
+  "frequency_min_thz": 30.0,
+  "frequency_max_thz": 60.0,
+  "param_map": {
+    "epsilon": 23.4348703622818,
+    "gap": 0.29831843748688697,
+    "thickness": 1.3031071662902831,
+    "radius": 0.986927255988121
+  }
+}

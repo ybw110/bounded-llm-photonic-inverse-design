@@ -13,7 +13,7 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Data, checkpoints, raw logs & API secrets
+# Local scratch, model checkpoints, huge raw MATLAB files (>100 MB) & API secrets
 data/
 outputs/
 legacy/
@@ -21,6 +21,10 @@ legacy/
 *.pt
 *.pth
 *.mat
-*.csv
+*.cst
+*.mod
 *.npy
-*.npz
+
+# Explicitly allow curated open datasets and figure source data under dataset/
+!dataset/
+!dataset/**

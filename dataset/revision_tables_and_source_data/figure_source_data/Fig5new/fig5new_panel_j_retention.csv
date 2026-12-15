@@ -1,0 +1,6 @@
+cohort,n_pass,n_total,pass_rate
+Self valid,8,8,1.0
+Retr. low,11,14,0.7857142857142857
+Retr. near,1,6,0.16666666666666666
+Retr. fail,0,4,0.0
+PNN opt.,5,10,0.5

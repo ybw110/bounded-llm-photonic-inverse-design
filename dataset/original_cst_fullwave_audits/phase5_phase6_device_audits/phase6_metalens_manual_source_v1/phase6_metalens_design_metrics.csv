@@ -1,0 +1,2 @@
+design_frequency_thz,num_units,aperture_um,focal_length_um,mean_phase_error_rad,max_phase_error_rad,mean_selected_amplitude,min_selected_amplitude,mean_candidate_score,mirror_phase_mismatch_rad
+48.0,31,105.0,80.0,0.005070924758911133,0.024157285690307617,0.9100086419813095,0.7756889462471008,0.01856962883011288,0.0

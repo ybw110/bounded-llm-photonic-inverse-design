@@ -1,0 +1,27 @@
+{
+  "case_id": "b2_15_target_h_replay_fail_q0128",
+  "target_domain": "target_h",
+  "selected_bank_domain": "target_h",
+  "structure_type": "h_shape",
+  "frequency_min_thz": 30.0,
+  "frequency_max_thz": 60.0,
+  "params_raw": {
+    "thickness": 0.5199999809265137,
+    "refractive_index": 4.989999771118164,
+    "Lx": 0.6299999952316284,
+    "Lx1": 0.8500000238418579,
+    "Ly": 0.7799999713897705,
+    "Ly1": 1.9299999475479126
+  },
+  "spectra_csv": "outputs\\revision_as_v1\\workstream3_cst\\batch2_stratified_replay_16\\spectra\\b2_15_target_h_replay_fail_q0128_spectra.csv",
+  "expected_result_csv": "outputs\\revision_as_v1\\workstream3_cst\\batch2_stratified_replay_16\\cst_results\\b2_15_target_h_replay_fail_q0128_cst_spectrum.csv",
+  "source_group": "target_h_stratified_replay",
+  "stratum": "fail",
+  "query_index": 128,
+  "bank_source_index": 2110,
+  "offline_mse": 0.05008946359157562,
+  "offline_f0_err_thz": 1.0,
+  "offline_bw_err_thz": 0.6366769726246417,
+  "offline_pass_full": false,
+  "pnn_vs_stored_mse": 0.0010878931498154998
+}

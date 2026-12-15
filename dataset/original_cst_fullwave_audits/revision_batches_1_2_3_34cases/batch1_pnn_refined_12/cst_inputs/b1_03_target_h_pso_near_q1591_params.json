@@ -1,0 +1,16 @@
+{
+  "case_id": "b1_03_target_h_pso_near_q1591",
+  "target_domain": "target_h",
+  "selected_bank_domain": "target_h",
+  "structure_type": "h_shape",
+  "frequency_min_thz": 30.0,
+  "frequency_max_thz": 60.0,
+  "param_map": {
+    "thickness": 0.9559378921985626,
+    "refractive_index": 4.040760427713394,
+    "Lx": 0.875371766090393,
+    "Lx1": 0.6698424339294433,
+    "Ly": 2.519015121459961,
+    "Ly1": 1.750946354866028
+  }
+}

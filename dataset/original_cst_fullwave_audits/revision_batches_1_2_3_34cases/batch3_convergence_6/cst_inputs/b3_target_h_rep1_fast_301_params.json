@@ -1,0 +1,16 @@
+{
+  "case_id": "b3_target_h_rep1_fast_301",
+  "target_domain": "target_h",
+  "selected_bank_domain": "target_h",
+  "structure_type": "h_shape",
+  "frequency_min_thz": 30.0,
+  "frequency_max_thz": 60.0,
+  "param_map": {
+    "thickness": 0.8899999856948853,
+    "refractive_index": 3.5,
+    "Lx": 0.5099999904632568,
+    "Lx1": 0.6100000143051147,
+    "Ly": 0.6499999761581421,
+    "Ly1": 1.3600000143051147
+  }
+}

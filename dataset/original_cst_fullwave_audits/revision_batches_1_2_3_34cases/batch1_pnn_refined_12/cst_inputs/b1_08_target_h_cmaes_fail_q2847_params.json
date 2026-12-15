@@ -1,0 +1,16 @@
+{
+  "case_id": "b1_08_target_h_cmaes_fail_q2847",
+  "target_domain": "target_h",
+  "selected_bank_domain": "target_h",
+  "structure_type": "h_shape",
+  "frequency_min_thz": 30.0,
+  "frequency_max_thz": 60.0,
+  "param_map": {
+    "thickness": 1.0,
+    "refractive_index": 5.0,
+    "Lx": 0.6502881407737732,
+    "Lx1": 0.8155726432800293,
+    "Ly": 2.219408404827118,
+    "Ly1": 2.6190415143966677
+  }
+}

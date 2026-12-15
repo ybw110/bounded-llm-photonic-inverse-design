@@ -1,0 +1,30 @@
+{
+  "case_id": "b1_12_source_pso_fail_q7101",
+  "target_domain": "source",
+  "selected_bank_domain": "source",
+  "structure_type": "cylinder",
+  "frequency_min_thz": 30.0,
+  "frequency_max_thz": 60.0,
+  "params_raw": {
+    "epsilon": 19.96817058324814,
+    "gap": 1.3783636778593065,
+    "thickness": 1.2401091665029527,
+    "radius": 0.9504913151264192
+  },
+  "spectra_csv": "outputs\\revision_as_v1\\workstream3_cst\\batch1_pnn_refined_12\\spectra\\b1_12_source_pso_fail_q7101_spectra.csv",
+  "expected_result_csv": "outputs\\revision_as_v1\\workstream3_cst\\batch1_pnn_refined_12\\cst_results\\b1_12_source_pso_fail_q7101_cst_spectrum.csv",
+  "source_group": "source_pso",
+  "stratum": "fail",
+  "query_index": 7101,
+  "initial_top1_amplitude_mse": 0.0029301878530532,
+  "offline_mse": 0.0020915388595312834,
+  "offline_f0_err_thz": 0.0,
+  "offline_bw_err_thz": 3.924258840257991,
+  "offline_pass_full": false,
+  "params_norm": [
+    0.6129361987113953,
+    0.8816301226615906,
+    0.7048658728599548,
+    0.8952540159225464
+  ]
+}

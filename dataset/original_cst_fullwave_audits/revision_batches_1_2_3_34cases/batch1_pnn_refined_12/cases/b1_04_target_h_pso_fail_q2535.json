@@ -1,0 +1,34 @@
+{
+  "case_id": "b1_04_target_h_pso_fail_q2535",
+  "target_domain": "target_h",
+  "selected_bank_domain": "target_h",
+  "structure_type": "h_shape",
+  "frequency_min_thz": 30.0,
+  "frequency_max_thz": 60.0,
+  "params_raw": {
+    "thickness": 0.9593521952629089,
+    "refractive_index": 3.8029834926128387,
+    "Lx": 0.6769121050834656,
+    "Lx1": 0.6334112048149109,
+    "Ly": 1.0017199844121933,
+    "Ly1": 1.7774989128112795
+  },
+  "spectra_csv": "outputs\\revision_as_v1\\workstream3_cst\\batch1_pnn_refined_12\\spectra\\b1_04_target_h_pso_fail_q2535_spectra.csv",
+  "expected_result_csv": "outputs\\revision_as_v1\\workstream3_cst\\batch1_pnn_refined_12\\cst_results\\b1_04_target_h_pso_fail_q2535_cst_spectrum.csv",
+  "source_group": "target_h_pso",
+  "stratum": "fail",
+  "query_index": 2535,
+  "initial_top1_amplitude_mse": 0.0003925614291802,
+  "offline_mse": 0.00012724785483442247,
+  "offline_f0_err_thz": 3.0,
+  "offline_bw_err_thz": 0.0,
+  "offline_pass_full": false,
+  "params_norm": [
+    0.9187043905258179,
+    0.20198899507522583,
+    0.44228026270866394,
+    0.3335280120372772,
+    0.22805453836917877,
+    0.580681324005127
+  ]
+}

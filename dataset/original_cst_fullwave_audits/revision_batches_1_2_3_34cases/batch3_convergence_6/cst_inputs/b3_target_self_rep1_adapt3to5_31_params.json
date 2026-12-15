@@ -1,0 +1,14 @@
+{
+  "case_id": "b3_target_self_rep1_adapt3to5_31",
+  "target_domain": "target_self",
+  "selected_bank_domain": "target_self",
+  "structure_type": "cylinder",
+  "frequency_min_thz": 0.5,
+  "frequency_max_thz": 1.0,
+  "param_map": {
+    "epsilon": 3.5999999046325684,
+    "gap": 1.4700000286102295,
+    "thickness": 0.9700000286102296,
+    "radius": 0.5899999737739563
+  }
+}

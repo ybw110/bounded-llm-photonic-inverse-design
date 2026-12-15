@@ -1,0 +1,7 @@
+policy,tau_stop,cum_acquired,offline_TS50_tau003,frac_low_le0005,frac_near_0005_003,expected_CST_3bin
+Fixed_H200 (domain_aware@200),,200.0,0.67,0.436,0.378,0.4055714285714286
+Seq_Calibrated (tau_stop=0.030),0.03,100.24,0.726,0.346,0.538,0.3615238095238095
+Seq_Calibrated (tau_stop=0.015),0.015,115.96,0.726,0.358,0.526,0.3689523809523809
+Seq_Calibrated (tau_stop=0.010),0.01,125.72,0.726,0.378,0.506,0.3813333333333333
+Seq_Calibrated (tau_stop=0.005),0.005,145.78,0.726,0.464,0.42,0.43457142857142855
+Seq_Calibrated (tau_stop=0.001),0.001,173.8,0.726,0.464,0.42,0.43457142857142855

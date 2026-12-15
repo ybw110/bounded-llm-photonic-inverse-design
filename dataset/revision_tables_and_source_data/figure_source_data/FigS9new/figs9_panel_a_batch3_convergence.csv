@@ -1,0 +1,7 @@
+case_id,target_domain,source_group,stratum,n_cst_pts,offline_vs_target_mse,cst_vs_target_mse,cst_vs_offline_mse,cst_f0_err_thz,cst_bw_err_thz,offline_pass_mse,offline_pass_full,cst_pass_mse,cst_pass_full,delta_mse_cst_minus_off,delta_log10_mse
+b3_target_h_rep1_fast_31,target_h,convergence_audit,fast_31,31,0.0002092550736139,0.0241171407459202,0.0263186437149638,0.0,0.0,True,True,True,True,0.0239078856723063,2.06164982117207
+b3_target_h_rep1_fast_301,target_h,convergence_audit,fast_301,301,0.0002092550736139,0.0249992689672728,0.0272470257010975,0.0,0.0,True,True,True,True,0.0247900138936588,2.0772513124181278
+b3_target_h_rep1_adapt3to5_31,target_h,convergence_audit,adapt3to5_31,31,0.0002092550736139,0.001184920832769,0.0004516581870143,30.0,0.0,True,True,True,False,0.000975665759155,0.7530133383933588
+b3_target_self_rep1_fast_31,target_self,convergence_audit,fast_31,31,4.458246774210464e-11,2.999769434598419e-06,3.0150784178714327e-06,0.4335,0.0363640417230651,True,True,True,False,2.999724852130677e-06,4.827923771668663
+b3_target_self_rep1_fast_301,target_self,convergence_audit,fast_301,301,4.458246774210464e-11,2.9994295507042667e-06,3.014739850899361e-06,0.4335,0.0363640417230651,True,True,True,False,2.9993849682365248e-06,4.827874561865741
+b3_target_self_rep1_adapt3to5_31,target_self,convergence_audit,adapt3to5_31,31,4.458246774210464e-11,3.0000721384978472e-06,3.0153855542990715e-06,0.4335,0.0363640417230651,True,True,True,False,3.0000275560301053e-06,4.827967593703522

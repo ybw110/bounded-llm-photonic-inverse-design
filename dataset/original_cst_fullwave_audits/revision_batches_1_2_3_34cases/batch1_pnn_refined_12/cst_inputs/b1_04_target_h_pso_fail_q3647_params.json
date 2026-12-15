@@ -1,0 +1,16 @@
+{
+  "case_id": "b1_04_target_h_pso_fail_q3647",
+  "target_domain": "target_h",
+  "selected_bank_domain": "target_h",
+  "structure_type": "h_shape",
+  "frequency_min_thz": 30.0,
+  "frequency_max_thz": 60.0,
+  "param_map": {
+    "thickness": 1.0,
+    "refractive_index": 4.471291899681091,
+    "Lx": 0.5,
+    "Lx1": 0.9,
+    "Ly": 2.3369717597961426,
+    "Ly1": 2.7
+  }
+}

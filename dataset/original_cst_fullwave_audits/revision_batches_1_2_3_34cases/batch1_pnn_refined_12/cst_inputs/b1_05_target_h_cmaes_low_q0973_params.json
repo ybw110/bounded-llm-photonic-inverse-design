@@ -1,0 +1,16 @@
+{
+  "case_id": "b1_05_target_h_cmaes_low_q0973",
+  "target_domain": "target_h",
+  "selected_bank_domain": "target_h",
+  "structure_type": "h_shape",
+  "frequency_min_thz": 30.0,
+  "frequency_max_thz": 60.0,
+  "param_map": {
+    "thickness": 0.519064374268055,
+    "refractive_index": 4.485622584819794,
+    "Lx": 0.7269623756408692,
+    "Lx1": 0.6004656672477722,
+    "Ly": 0.6610449880361557,
+    "Ly1": 2.0162227869033815
+  }
+}

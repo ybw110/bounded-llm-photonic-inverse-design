@@ -1,0 +1,5 @@
+request_id,request_label,center_frequency_thz,bandwidth_thz,depth,role
+mf01_center45_bw5_d90,Hero deep notch,45.0,5.0,0.9,Current hero request with a deep central notch.
+mf02_center42_bw5_d85,Low-frequency shift,42.0,5.0,0.85,Move the notch request toward the lower source-cylinder band.
+mf03_center50_bw5_d85,High-frequency shift,50.0,5.0,0.85,Move the notch request toward the higher source-cylinder band.
+mf04_center45_bw8_d75,Broad shallow notch,45.0,8.0,0.75,Change bandwidth and depth while keeping the centre fixed.

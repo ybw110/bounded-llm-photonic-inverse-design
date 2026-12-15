@@ -1,0 +1,14 @@
+{
+  "case_id": "b1_10_source_pso_low_q8645",
+  "target_domain": "source",
+  "selected_bank_domain": "source",
+  "structure_type": "cylinder",
+  "frequency_min_thz": 30.0,
+  "frequency_max_thz": 60.0,
+  "param_map": {
+    "epsilon": 13.537120662629604,
+    "gap": 0.2919410951435566,
+    "thickness": 1.4726380199193954,
+    "radius": 0.6567361503839493
+  }
+}

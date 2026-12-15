@@ -1,0 +1,2 @@
+candidate_rank,dataset_index,source_index,amplitude_mse,candidate_center_frequency_thz,candidate_min_amplitude,candidate_mean_amplitude,epsilon_raw,epsilon_norm,gap_raw,gap_norm,thickness_raw,thickness_norm,radius_raw,radius_norm
+0.0,44935.0,64191.0,0.013832989611714747,44.0,0.12838493287563324,0.8233541956832332,21.229999542236328,0.7099999785423279,1.5299999713897705,0.9862068891525269,0.9700000286102295,0.44761908054351807,0.9200000166893005,0.8631579279899597

@@ -1,0 +1,23 @@
+{
+  "case_id": "b3_target_self_rep1_fine_adapt5to8_301",
+  "target_domain": "target_self",
+  "selected_bank_domain": "target_self",
+  "structure_type": "cylinder",
+  "frequency_min_thz": 0.5,
+  "frequency_max_thz": 1.0,
+  "params_raw": {
+    "epsilon": 3.5999999046325684,
+    "gap": 1.4700000286102295,
+    "thickness": 0.9700000286102296,
+    "radius": 0.5899999737739563
+  },
+  "spectra_csv": "outputs\\revision_as_v1\\workstream3_cst\\batch3_convergence_6\\spectra\\b3_target_self_rep1_fine_adapt5to8_301_spectra.csv",
+  "expected_result_csv": "outputs\\revision_as_v1\\workstream3_cst\\batch3_convergence_6\\cst_results\\b3_target_self_rep1_fine_adapt5to8_301_cst_spectrum.csv",
+  "source_group": "convergence_audit",
+  "stratum": "fine_adapt5to8_301",
+  "ref_case_id": "case_009_target_self_q0323_raw_spectrum_fs20",
+  "fast_mode": false,
+  "sample_count": 301,
+  "mesh_min_passes": 5,
+  "mesh_max_passes": 8
+}

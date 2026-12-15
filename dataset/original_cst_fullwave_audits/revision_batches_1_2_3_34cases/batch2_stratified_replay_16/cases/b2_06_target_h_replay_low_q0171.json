@@ -1,0 +1,27 @@
+{
+  "case_id": "b2_06_target_h_replay_low_q0171",
+  "target_domain": "target_h",
+  "selected_bank_domain": "target_h",
+  "structure_type": "h_shape",
+  "frequency_min_thz": 30.0,
+  "frequency_max_thz": 60.0,
+  "params_raw": {
+    "thickness": 0.8299999833106995,
+    "refractive_index": 4.630000114440918,
+    "Lx": 0.6000000238418579,
+    "Lx1": 0.8100000023841858,
+    "Ly": 2.5299999713897705,
+    "Ly1": 2.509999990463257
+  },
+  "spectra_csv": "outputs\\revision_as_v1\\workstream3_cst\\batch2_stratified_replay_16\\spectra\\b2_06_target_h_replay_low_q0171_spectra.csv",
+  "expected_result_csv": "outputs\\revision_as_v1\\workstream3_cst\\batch2_stratified_replay_16\\cst_results\\b2_06_target_h_replay_low_q0171_cst_spectrum.csv",
+  "source_group": "target_h_stratified_replay",
+  "stratum": "low",
+  "query_index": 171,
+  "bank_source_index": 21898,
+  "offline_mse": 0.0042911614291369915,
+  "offline_f0_err_thz": 1.0,
+  "offline_bw_err_thz": 0.22807222477093347,
+  "offline_pass_full": true,
+  "pnn_vs_stored_mse": 0.010259660892188549
+}

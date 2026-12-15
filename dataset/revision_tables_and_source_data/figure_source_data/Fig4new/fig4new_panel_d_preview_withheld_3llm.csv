@@ -1,0 +1,5 @@
+model,target_h_exposed_ts50,target_h_withheld_ts50,target_self_withheld_budget
+DeepSeek,0.792,0.61,20.0
+GLM-5.1,0.792,0.61,20.0
+Gemini 3.5-lite,0.788,0.61,20.0
+Learned list (S37),0.792,0.61,200.0

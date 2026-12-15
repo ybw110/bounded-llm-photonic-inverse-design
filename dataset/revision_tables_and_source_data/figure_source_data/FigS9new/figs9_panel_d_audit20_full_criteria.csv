@@ -1,0 +1,4 @@
+group,n,offline_pass_full,cst_pass_mse,cst_pass_f0,cst_pass_bw,cst_pass_full,cst_valid_joint_mse,cst_valid_joint_full,median_cst_mse,median_cst_f0_err,max_cst_f0_err,median_cst_bw_err,max_cst_bw_err
+target_h_domain_valid,8,8,8,7,8,7,8,7,0.0210007338580546,0.0,3.0,0.0,0.0
+target_self_domain_valid,8,8,8,0,0,0,8,0,2.88588741987816e-06,0.4335,0.4335,0.0361137036706782,0.0365331069875812
+target_h_topology_invalid_source,4,4,4,2,2,2,0,0,0.0019505290614796,6.0,13.0,4.759386444750341,9.566778021279774

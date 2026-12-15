@@ -1,0 +1,16 @@
+{
+  "case_id": "b2_07_target_h_replay_near_q0107",
+  "target_domain": "target_h",
+  "selected_bank_domain": "target_h",
+  "structure_type": "h_shape",
+  "frequency_min_thz": 30.0,
+  "frequency_max_thz": 60.0,
+  "param_map": {
+    "thickness": 0.8799999952316284,
+    "refractive_index": 4.199999809265137,
+    "Lx": 0.75,
+    "Lx1": 0.550000011920929,
+    "Ly": 1.5299999713897705,
+    "Ly1": 1.9600000381469727
+  }
+}
