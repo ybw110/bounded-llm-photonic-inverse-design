@@ -304,7 +304,7 @@ def build_figs8() -> None:
         ci10 = gc["ci95_hw_10seeds"].to_numpy(float)
         y3 = gc["mean_3seeds_target_s50"].to_numpy(float)
 
-        ax.fill_between(x, y10 - ci10, y10 + ci10, color=C_PALE_BLUE, alpha=0.55, zorder=3, label="10-seed 95% CI (±0.006–0.015)")
+        ax.fill_between(x, y10 - ci10, y10 + ci10, color=C_PALE_BLUE, alpha=0.55, zorder=3, label="10-seed 95% CI (±0.028 at k=20; ≤0.015, k≥50)")
         ax.plot(
             x,
             y10,

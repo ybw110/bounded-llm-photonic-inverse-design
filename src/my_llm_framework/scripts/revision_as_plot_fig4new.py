@@ -222,7 +222,7 @@ def load_panel_c_data() -> pd.DataFrame:
             {"label": "GLM-5.1", "S50": glm["S50"], "S50_sd": glm["S50_sd"], "TS50": glm["TS50"], "TS50_sd": glm["TS50_sd"], "Cost": glm["Sel"], "Cost_sd": glm["Sel_sd"]},
             {"label": "Gemini", "S50": gem["S50"], "S50_sd": gem["S50_sd"], "TS50": gem["TS50"], "TS50_sd": gem["TS50_sd"], "Cost": gem["Sel"], "Cost_sd": gem["Sel_sd"]},
             {"label": "Preview-greedy", "S50": 0.8847, "S50_sd": 0.0031, "TS50": 0.7920, "TS50_sd": 0.0040, "Cost": 67.08, "Cost_sd": 1.69},
-            {"label": "Learned*", "S50": 0.8880, "S50_sd": 0.0000, "TS50": 0.7920, "TS50_sd": 0.0000, "Cost": 88.96, "Cost_sd": 0.00},
+            {"label": "Learned list", "S50": 0.8967, "S50_sd": 0.0012, "TS50": 0.7920, "TS50_sd": 0.0040, "Cost": 54.54, "Cost_sd": 3.03},
         ]
     )
 
@@ -259,7 +259,7 @@ def load_panel_e_data() -> pd.DataFrame:
             {"label": "Seq-Rule", "S50": sr["S50"], "S50_sd": sr["S50_sd"], "TS50": sr["TS50"], "TS50_sd": sr["TS50_sd"], "Cum": sr["Cum"], "Cum_sd": sr["Cum_sd"]},
             {"label": "DeepSeek", "S50": ds["S50"], "S50_sd": ds["S50_sd"], "TS50": ds["TS50"], "TS50_sd": ds["TS50_sd"], "Cum": ds["Cum"], "Cum_sd": ds["Cum_sd"]},
             {"label": "Gemini", "S50": ge["S50"], "S50_sd": ge["S50_sd"], "TS50": ge["TS50"], "TS50_sd": ge["TS50_sd"], "Cum": ge["Cum"], "Cum_sd": ge["Cum_sd"]},
-            {"label": "GLM-5.1*", "S50": gl["S50"], "S50_sd": 0.0, "TS50": gl["TS50"], "TS50_sd": 0.0, "Cum": gl["Cum"], "Cum_sd": 0.0},
+            {"label": "GLM-5.1 (s48)", "S50": gl["S50"], "S50_sd": 0.0, "TS50": gl["TS50"], "TS50_sd": 0.0, "Cum": gl["Cum"], "Cum_sd": 0.0},
         ]
     )
 
@@ -283,7 +283,7 @@ def build_shared_policy_tables() -> tuple[pd.DataFrame, pd.DataFrame]:
         ("GLM-5.1 (exposed, 3s)", f"{gl_e['S50']:.3f}±{gl_e['S50_sd']:.3f}", f"{gl_e['TS50']:.3f}±{gl_e['TS50_sd']:.3f}", f"{gl_e['MSE']:.2e}", f"{gl_e['Sel']:.1f}*", f"{gl_e['FB']:.3f}"),
         ("Gemini-3.5-lite (exp., 3s)", f"{ge_e['S50']:.3f}±{ge_e['S50_sd']:.3f}", f"{ge_e['TS50']:.3f}±{ge_e['TS50_sd']:.3f}", f"{ge_e['MSE']:.2e}", f"{ge_e['Sel']:.1f}*", f"{ge_e['FB']:.3f}"),
         ("Preview-greedy (exp., 3s)", "0.885±0.003", "0.792±0.004", "8.28e-03", "67.1*", "—"),
-        ("Learned list (exp., s48)", "0.888", "0.792", "9.91e-03", "89.0*", "0.000"),
+        ("Learned list (exp., 3s)", "0.897±0.001", "0.792±0.004", "1.13e-02", "54.5*", "0.000"),
         ("3 LLMs (preview withheld)", "0.826", "0.610", "9.99e-03", "200.0", "0–0.004"),
         ("Learned list (withheld)", "0.826", "0.610", "9.99e-03", "200.0", "0.000"),
         ("Nested Fixed H-200 (3s)", f"{fh_n['S50']:.3f}±{fh_n['S50_sd']:.3f}", f"{fh_n['TS50']:.3f}±{fh_n['TS50_sd']:.3f}", f"{fh_n['MSE']:.2e}", "200.0†", "—"),
@@ -344,7 +344,7 @@ def draw_panel_a(ax: plt.Axes, *, panel: str = "a") -> None:
     box(0.02, 0.46, 0.28, 0.17, "Source-only\nmemory", fc="#FFFFFF")
     box(0.02, 0.20, 0.28, 0.17, "Few-shot target memory\nindep. / nested: 20–200", fc="#FFFFFF")
 
-    box(0.38, 0.49, 0.36, 0.36, "Structured evidence (zero-leakage)\nexposed / withheld / sequential\nspectral match + domain validity + cost", fc=PALETTE["pale_blue"])
+    box(0.38, 0.49, 0.36, 0.36, "Structured evidence (zero-oracle)\nexposed / withheld / sequential\nspectral match + domain validity + cost", fc=PALETTE["pale_blue"])
     box(0.38, 0.20, 0.36, 0.19, "LLM (3 families) / rule /\nlearned / oracle planner", fc=PALETTE["peach"])
 
     box(0.81, 0.43, 0.17, 0.29, "Top-50\ncandidates\n+ recovery", fc="#FFFFFF")
